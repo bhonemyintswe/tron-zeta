@@ -44,6 +44,12 @@ python "product_human_counter.py" --model yolo12m.pt --source testing_video.mp4 
 python "product_human_counter.py" --resume "output/bus/checkpoint_bus_latest.json"
 ```
 
+## Visual check run
+Show live video to verify detections/counts:
+```powershell
+python "visual_check_counter.py" --model yolo12m.pt --source testing_video.mp4 --camera-id workshop_main
+```
+
 ## Useful tuning flags
 - `--cooldown` default `10.0`
 - `--opposite-lock` default `4.0`
