@@ -61,12 +61,12 @@ Setup tool now enforces:
 
 ## Fresh run
 ```powershell
-python "product_human_counter.py" --model yolo12m.pt --source vid.mp4 --camera-id bus
+python "product_human_counter.py" --model yolo12m.pt --source testing_video.mp4 --camera-id workshop_main
 ```
 
 Short test clip (<1 hour):
 ```powershell
-python "product_human_counter.py" --model yolo12m.pt --source testing_video.mp4 --camera-id workshop_main --min-video-hours 0.1
+python "product_human_counter.py" --model yolo12m.pt --source testing_video.mp4 --camera-id workshop_main --min-video-hours 0.6 
 ```
 
 ## Resume run
