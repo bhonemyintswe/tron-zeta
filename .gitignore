@@ -23,3 +23,6 @@ output/
 *.tif
 *.tiff
 *.webp
+
+# Setup tool config backups
+*.backup_*.json
