@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Runtime outputs
+output/
+
+# Videos
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Model weights
+*.pt
+
+# Images
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.gif
+*.tif
+*.tiff
+*.webp
