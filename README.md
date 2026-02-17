@@ -1,11 +1,41 @@
-﻿# Tron Zeta Product Human Counter
+# Tron Zeta Product Human Counter
 
 This folder contains a production-focused, headless human counter for long CCTV videos.
 
-## File
+## Installation
+### Option A: Conda (recommended)
+```powershell
+git clone https://github.com/bhonemyintswe/tron-zeta.git
+cd tron-zeta
+conda create -n tron-zeta python=3.10 -y
+conda activate tron-zeta
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+### Option B: Python venv
+```powershell
+git clone https://github.com/bhonemyintswe/tron-zeta.git
+cd tron-zeta
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+### Verify install
+```powershell
+python -c "import cv2, numpy, ultralytics; print('install ok')"
+```
+
+Place your YOLO model file in project root (for example `yolo12m.pt`) or pass a full path with `--model`.
+
+## Files
 - `product_human_counter.py`
 - `setup_camera.py`
-- `configs/` (copied camera configs and reference images)
+- `visual_check_counter.py`
+- `requirements.txt`
+- `configs/` (camera configs and reference images)
 
 ## Input assumptions
 - Camera lines are configured with `setup_camera.py`.
